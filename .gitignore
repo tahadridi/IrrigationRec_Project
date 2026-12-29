@@ -1,0 +1,15 @@
+﻿# Donnees privees / locales
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*credentials*
+**/application-local.properties
+**/application-secret.properties
+**/application.properties.local
+**/application-*.local.yml
+**/application-*.local.yaml
+.metadata/
+*.log
